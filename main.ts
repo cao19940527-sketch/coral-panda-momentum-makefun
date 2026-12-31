@@ -1,15 +1,20 @@
 // Sandbox entrypoint for predicted-crypto-week-02 (Node 22, standard library only).
 // Copies PREDICTED.json from the repository root (/bot) to /output/PREDICTED.json.
 // The live bot (bot.mjs) runs outside the sandbox; no secrets are in this repo.
-import { copyFileSync, mkdirSync } from 'node:fs';
+import { copyFileSync, existsSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 
 const BOT_DIR = process.env.MAKEFUN_BOT_DIR ?? '/bot';
 const OUTPUT_DIR = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
+const SOURCE = join(BOT_DIR, 'PREDICTED.json');
 
+if (!existsSync(SOURCE)) {
+  console.error(`PREDICTED.json not found at ${SOURCE}`);
+  process.exit(1);
+}
 mkdirSync(OUTPUT_DIR, { recursive: true });
 try {
-  copyFileSync(join(BOT_DIR, 'PREDICTED.json'), join(OUTPUT_DIR, 'PREDICTED.json'));
+  copyFileSync(SOURCE, join(OUTPUT_DIR, 'PREDICTED.json'));
 } catch (err) {
   console.error(`PREDICTED.json could not be copied from ${BOT_DIR}: ${(err as Error).message}`);
   process.exit(1);
