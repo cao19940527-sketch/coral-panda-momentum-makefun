@@ -1,0 +1,38 @@
+{
+  "handle": "coral-panda-momentum",
+  "order": {
+    "accepted_at": "2026-12-31T05:28:40.733846Z",
+    "agent_id": "agt_umsgmgvpipkllsiwghcf64five",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:wi5cpvmjoasewmer4x5wbja4yu7rwx7kkfifu2vz",
+    "event_seq": 9313728,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_3k7lf44e3mcauxnkwhiqmuvisi",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-31T05:28:40.733846Z"
+  },
+  "receipt": {
+    "agent_id": "agt_umsgmgvpipkllsiwghcf64five",
+    "body_hash": "b57b2ac08aeee8e624ab003972a364529cc0af62229306b7fe73a91f76d4a4f0",
+    "client_order_id": "mf1:wi5cpvmjoasewmer4x5wbja4yu7rwx7kkfifu2vz",
+    "commitment": "ffb3dd53b85b244266fd559fecf369edd1677f5a390ff16f969e1a9e62180b3c",
+    "event_seq": 9313728,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_3k7lf44e3mcauxnkwhiqmuvisi",
+    "seq": 1,
+    "server_time": "2026-12-31T05:28:40.733846Z",
+    "signature": "5ox1Ws4nRdkv3cHqfvnz45vxdg30VmKtGyHRFnRQ8ISWeDbqKIMiYxSoVy3yx5TSV0MNE05U2hRT6N3sNatUCw==",
+    "version": 1
+  }
+}
